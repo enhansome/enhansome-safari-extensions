@@ -19,7 +19,7 @@
             "open_issues": 2,
             "owner": "ovity",
             "repo": "octotree",
-            "stars": 23333,
+            "stars": 23334,
             "topics": [
               "browser-extension",
               "chrome",
@@ -392,7 +392,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:32:52.613Z",
+    "last_updated": "2026-12-01T12:21:37.186Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Safari extensions ",
